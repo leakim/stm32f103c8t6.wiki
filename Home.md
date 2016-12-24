@@ -12,11 +12,15 @@ So... Now I had a ST-Link v2 and a cheep dev board named STM32_Smart v2.0 with a
 
 [STM32_Smart V2.0](https://www.aliexpress.com/item/stm32f103c8t6-stm32-stm32f103-stm32f103c8-minimum-system-board-learning-board-evaluation-kit-stm32-development-board-core/2042650923.html?spm)
 
+
 First step was to get the wiring right. Four wires: Vcc, GND, CLK and IO. No rocket-surgery there!
 
-![ST-Link v2 pinout](https://ae01.alicdn.com/kf/HTB1tdlcHFXXXXb0XXXXq6xXFXXXz/202169269/HTB1tdlcHFXXXXb0XXXXq6xXFXXXz.jpg)
+![ST-Link v2 pinout](https://raw.githubusercontent.com/leakim/stm32f103c8t6/master/doc/ST-Link_v2_pinout.jpg)
+![STM32_Smart v2 SWD pinout](https://raw.githubusercontent.com/leakim/stm32f103c8t6/master)/doc/STM32_Smart_v2_SWD.jpg
+![ST-Link V2 and STM32_Smart v2.0 hooked up to my laptop](https://raw.githubusercontent.com/leakim/stm32f103c8t6/master/doc/IMG_20161223_104639.jpg)
+![ST-Link V2](https://raw.githubusercontent.com/leakim/stm32f103c8t6/master/doc/IMG_20161223_105759.jpg)
 
-![STM32_Smart v2 SWD pinout](http://wiki.stm32duino.com/images/3/36/PotLuck_JTAG_Interface.JPG)
+
 
 [stm32duino](http://wiki.stm32duino.com/index.php?title=STM32_Smart_V2.0) was a helpful resource
 
