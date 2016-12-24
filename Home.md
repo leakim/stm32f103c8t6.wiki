@@ -1,8 +1,6 @@
 This is just for fun!
 
-This project was based on notes from rogerclarkmelbourne/Arduino_STM32
-
-[rogerclarkmelbourne/Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux)
+This project was based on notes from [rogerclarkmelbourne/Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux)
 
 
 Originally I got myself a ST-Link v2 programmer because I needed to fix one of my gadgets that had failed during firmware update over USB so I thought I would do it over SWD or JTAG. In the end it was never needed as the update had failed due to a bad USB cable and once I changed it I was able to update the firmware successfully.
@@ -143,9 +141,8 @@ and in another terminal my telnet session
 
 Real Awesome!
 
-So what parts did I "skip". I first downloaded "maple_mini_boot20.bin" from the web and loaded successfully. I then tried to compile my own and tested but when connecting the dev board usb to my laptop I got the same output as when it had been pre-loaded with. Apparently arm-gcc-none-eabi 4.9 does not play well with this code. So had to switch from gcc 4.9 to gcc 4.8.
+So what parts did I "skip". I first downloaded [maple_mini_boot20.bin](https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/STM32F1/binaries/maple_mini_boot20.bin) and loaded it successfully. I then tried to compile my own and tested but when connecting the dev board usb to my laptop I got the same output as when it had been pre-loaded with. Apparently gcc-arm-none-eabi 4.9 does not play well with this code. So had to switch from gcc 4.9 to gcc 4.8. (Perhaps I should try gcc 5)
 
-[maple_mini_boot20.bin](https://github.com/rogerclarkmelbourne/STM32duino-bootloader/raw/master/STM32F1/binaries/maple_mini_boot20.bin)
 
 `rmadison gcc-arm-none-eabi`
  `gcc-arm-none-eabi | 4.8.2-14ubuntu1+6    | trusty/universe  | amd64, arm64, armhf, i386, powerpc`
