@@ -13,6 +13,12 @@ So... Now I had a ST-Link v2 and a cheep dev board named STM32_Smart v2.0 with a
 
 First step was to get the wiring right. Four wires: Vcc, GND, CLK and IO. No rocket-surgery there!
 
+![ST-Link v2 pinout](https://ae01.alicdn.com/kf/HTB1tdlcHFXXXXb0XXXXq6xXFXXXz/202169269/HTB1tdlcHFXXXXb0XXXXq6xXFXXXz.jpg)
+
+![STM32_Smart v2 SWD pinout](http://wiki.stm32duino.com/images/3/36/PotLuck_JTAG_Interface.JPG)
+
+[stm32duino](http://wiki.stm32duino.com/index.php?title=STM32_Smart_V2.0) was a helpful resource
+
 Ok, skipped one step here. I first tried out the STM_Smart board USB to my linux laptop for reference and got this from dmesg.
 
 `[  896.776235] usb 2-1: new full-speed USB device number 16 using xhci_hcd`
