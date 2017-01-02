@@ -1,12 +1,12 @@
 
-This is just for fun!
+Having fun with OpenOCD, ST-Link V2 and a STM32F103C8T6 dev board (STM32_Smart v2.0)
 
 This project was based on notes from [rogerclarkmelbourne/Arduino_STM32](https://github.com/rogerclarkmelbourne/Arduino_STM32/wiki/Programming-an-STM32F103XXX-with-a-generic-%22ST-Link-V2%22-programmer-from-Linux)
 
 
-Originally I got myself a ST-Link v2 programmer because I needed to fix one of my gadgets that had failed during firmware update over USB so I thought I would do it over SWD or JTAG. In the end it was never needed as the update had failed due to a bad USB cable and once I changed it I was able to update the firmware successfully.
+Originally I got myself a ST-Link v2 programmer because I needed to fix one of my gadgets that had failed during firmware upgrade over USB so I thought I would fix it using SWD or JTAG. In the end it was never needed as the upgrade had failed due to a bad USB cable and once I changed it I was able to upgrade the firmware successfully.
 
-So... Now I had a ST-Link v2 and a cheep dev board named STM32_Smart v2.0 with a stm32f103c8t6, both from Ali. So lets if I can get them to work with OpenOCD?
+So... Now I had a ST-Link v2 and a cheep dev board named STM32_Smart v2.0 with a stm32f103c8t6, both from Ali. So lets see if I can get them to work with OpenOCD?
 
 [ ST-Link V2](https://www.aliexpress.com/item/Best-Quality-ST-Link-stlink-V2-for-STM8S-STM8L-STM32-Cortex-M0-Cortex-M3-SWIM-JTAG/32322884886.html?spm=2114.13010608.0.0.9r4tP8)
 
@@ -46,9 +46,9 @@ Ok, skipped one step here. I first tried out the STM_Smart board USB to my linux
 
 This was with what was pre-loaded.
 
-Next up was try to see it was willing to talk to OpenOCD.
+Next up was to try and see it was willing to talk to OpenOCD.
 
-Hooked it up ST-Link USB dongle to my laptop. Wired in the dev board four wire and started OpenOCD from default ubuntu repository. Please see my Makefile for what commands I used.
+Wired in the dev board four wire to the ST-Link v2 USB dongle connected to my laptop and started OpenOCD from default ubuntu repository. Please see my Makefile for what commands I used.
 
 ```
 make ocd
@@ -182,7 +182,7 @@ make maple-mini
 ...
 ```
 
-This produced a maple-mini bootloader that produced something "not-broken" when the dev-board was connected to my laptop. Nice!
+This produced a maple-mini bootloader that was "not-broken" when the dev-board was connected to my laptop. Nice!
 
 And this was the output of dmesg and lsusb -vvvv
 
